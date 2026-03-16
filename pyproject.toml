@@ -1,0 +1,14 @@
+[project]
+name = "zeta-chroma"
+version = "0.1.0"
+description = "Standalone inference for Zeta-Chroma pixel-space DiT (lodestones/Zeta-Chroma)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=1.7.1",
+    "pillow>=12.1.1",
+    "safetensors>=0.7.0",
+    "torch>=2.10.0",
+    "tqdm>=4.67.3",
+    "transformers>=5.3.0",
+]
